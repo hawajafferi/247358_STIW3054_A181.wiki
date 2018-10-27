@@ -1,7 +1,8 @@
 **Extracting data from website using Maven and save in Excel file**
 
 Output : 
-![](C:\Users\Admin\Documents\Sem 5\Realtime Programming\assRT1.png) 
+![](C:\Users\Admin\Documents\Sem 5\Realtime Programming\assRT1.png)
+![UML](asRT1.PNG)
 ![](C:\Users\Admin\Documents\Sem 5\Realtime Programming\WikiMalaysiaTrivia.png)
 
 UML Diagram : 
